@@ -1,0 +1,12 @@
+String matching is an important topic in computer science because many systems need to search for patterns inside large text.
+
+
+The Rabin-Karp algorithm uses hashing and a sliding window to compare text segments quickly.
+
+
+Plagiarism checking compares a student submission with reference documents and reports very similar content.
+
+
+Teachers can use this kind of report to review copied work and guide students toward original writing.
+
+

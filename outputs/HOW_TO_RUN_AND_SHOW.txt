@@ -1,0 +1,62 @@
+HOW TO RUN THIS PROJECT
+=======================
+
+This is a command-line Python project. It does not have a login page or web dashboard.
+
+Option 1: Run by double-clicking
+--------------------------------
+1. Open the project folder.
+2. Double-click run_project.bat.
+3. A terminal window will open and show the plagiarism score.
+4. Take a screenshot of that terminal output.
+
+Option 2: Run from terminal
+---------------------------
+1. Open Command Prompt or PowerShell.
+2. Go to the project folder:
+
+   cd C:\Users\ASUS\Documents\Codex\2026-06-03\files-mentioned-by-the-user-pasted-2
+
+3. Run:
+
+   python main.py
+
+WHAT TO SHOW FOR PROJECT EXECUTION
+==================================
+
+Show these files/screens:
+
+1. Project folder structure
+2. documents\original.txt
+3. documents\submitted.txt
+4. Terminal output after running python main.py
+5. reports\plagiarism_report.txt
+6. README.md
+
+EXPECTED OUTPUT
+===============
+
+Plagiarism Detector Using String Matching Algorithms
+=======================================================
+Original document : documents\original.txt
+Submitted document: documents\submitted.txt
+Plagiarism score : 47.59%
+Risk level       : Moderate plagiarism risk
+KMP matches      : 2 full sentence(s)
+Rabin-Karp hits  : 144 unique window(s)
+Report saved     : reports\plagiarism_report.txt
+
+DASHBOARD OPTION
+================
+
+I also added a local browser dashboard. No login is required.
+
+Run:
+
+   python dashboard.py
+
+Then open this in your browser:
+
+   http://127.0.0.1:8000
+
+Click "Analyze Plagiarism" to see the final score, risk level, KMP matches, Rabin-Karp hits, and the full report.

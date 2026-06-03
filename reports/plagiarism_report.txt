@@ -1,0 +1,33 @@
+PLAGIARISM DETECTION REPORT
+=============================
+Generated At       : 2026-06-03 13:12:04
+Original Document  : C:\Users\ASUS\Documents\Codex\2026-06-03\files-mentioned-by-the-user-pasted-2\documents\original.txt
+Submitted Document : C:\Users\ASUS\Documents\Codex\2026-06-03\files-mentioned-by-the-user-pasted-2\documents\submitted.txt
+
+Final Score        : 47.59%
+Risk Level         : Moderate plagiarism risk
+Exact Coverage     : 50.35%
+Shingle Jaccard    : 25.89%
+Matched Coverage   : 61.54%
+
+KMP Exact Sentence Matches
+--------------------------
+1. String matching is an important topic in computer science because many systems need to search for patterns inside large text.
+2. The Rabin-Karp algorithm uses hashing and a sliding window to compare text segments quickly.
+
+Rabin-Karp Window Matches
+-------------------------
+1. string matching is an important topic in comp
+2. tring matching is an important topic in compu
+3. ring matching is an important topic in comput
+4. ing matching is an important topic in compute
+5. ng matching is an important topic in computer
+6. g matching is an important topic in computer 
+7.  matching is an important topic in computer s
+8. matching is an important topic in computer sc
+9. atching is an important topic in computer sci
+10. tching is an important topic in computer scie
+
+DSA Concepts Used
+-----------------
+String matching, KMP, Rabin-Karp, rolling hash, sliding window, sets, maps, file handling.

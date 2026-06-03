@@ -1,0 +1,18 @@
+Data structures and algorithms help software engineers solve problems efficiently.
+
+
+String matching is an important topic in computer science because many systems need to search for patterns inside large text.
+
+
+The KMP algorithm uses a longest prefix suffix table to avoid repeated comparisons.
+
+
+The Rabin-Karp algorithm uses hashing and a sliding window to compare text segments quickly.
+
+
+Plagiarism detection compares submitted work with reference documents and reports copied or highly similar content.
+
+
+Universities and online learning platforms use plagiarism detection to protect academic integrity.
+
+

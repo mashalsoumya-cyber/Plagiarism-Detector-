@@ -1,0 +1,112 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Plagiarism Detector Result</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, Helvetica, sans-serif;
+      background: #f7fafb;
+      color: #172026;
+    }
+    header {
+      background: #ffffff;
+      border-bottom: 1px solid #d9e2e7;
+      padding: 18px 24px;
+    }
+    main {
+      max-width: 1100px;
+      margin: 0 auto;
+      padding: 22px;
+    }
+    h1 { margin: 0; font-size: 25px; }
+    .cards {
+      display: grid;
+      grid-template-columns: repeat(4, minmax(0, 1fr));
+      gap: 12px;
+      margin-bottom: 18px;
+    }
+    .card {
+      background: #ffffff;
+      border: 1px solid #d9e2e7;
+      border-radius: 8px;
+      padding: 14px;
+    }
+    .metric {
+      margin-top: 6px;
+      font-size: 26px;
+      font-weight: 800;
+    }
+    pre {
+      background: #ffffff;
+      border: 1px solid #d9e2e7;
+      border-radius: 8px;
+      padding: 16px;
+      white-space: pre-wrap;
+      overflow: auto;
+      font: 14px/1.5 Consolas, "Courier New", monospace;
+    }
+    @media (max-width: 760px) {
+      .cards { grid-template-columns: 1fr; }
+    }
+  </style>
+</head>
+<body>
+  <header><h1>Plagiarism Detector Dashboard Result</h1></header>
+  <main>
+    <section class="cards">
+      <div class="card"><div>Plagiarism Score</div><div class="metric">47.59%</div></div>
+      <div class="card"><div>Risk Level</div><div class="metric">Moderate plagiarism risk</div></div>
+      <div class="card"><div>Exact Coverage</div><div class="metric">50.35%</div></div>
+      <div class="card"><div>Matched Coverage</div><div class="metric">61.54%</div></div>
+    </section>
+    <h2>Terminal Execution</h2>
+    <pre>Plagiarism Detector Using String Matching Algorithms
+=======================================================
+Original document : C:\Users\ASUS\Documents\Codex\2026-06-03\files-mentioned-by-the-user-pasted-2\documents\original.txt
+Submitted document: C:\Users\ASUS\Documents\Codex\2026-06-03\files-mentioned-by-the-user-pasted-2\documents\submitted.txt
+Plagiarism score : 47.59%
+Risk level       : Moderate plagiarism risk
+KMP matches      : 2 full sentence(s)
+Rabin-Karp hits  : 144 unique window(s)
+Report saved     : C:\Users\ASUS\Documents\Codex\2026-06-03\files-mentioned-by-the-user-pasted-2\reports\plagiarism_report.txt</pre>
+    <h2>Final Report</h2>
+    <pre>PLAGIARISM DETECTION REPORT
+=============================
+Generated At       : 2026-06-03 12:57:11
+Original Document  : C:\Users\ASUS\Documents\Codex\2026-06-03\files-mentioned-by-the-user-pasted-2\documents\original.txt
+Submitted Document : C:\Users\ASUS\Documents\Codex\2026-06-03\files-mentioned-by-the-user-pasted-2\documents\submitted.txt
+
+Final Score        : 47.59%
+Risk Level         : Moderate plagiarism risk
+Exact Coverage     : 50.35%
+Shingle Jaccard    : 25.89%
+Matched Coverage   : 61.54%
+
+KMP Exact Sentence Matches
+--------------------------
+1. String matching is an important topic in computer science because many systems need to search for patterns inside large text.
+2. The Rabin-Karp algorithm uses hashing and a sliding window to compare text segments quickly.
+
+Rabin-Karp Window Matches
+-------------------------
+1. string matching is an important topic in comp
+2. tring matching is an important topic in compu
+3. ring matching is an important topic in comput
+4. ing matching is an important topic in compute
+5. ng matching is an important topic in computer
+6. g matching is an important topic in computer 
+7.  matching is an important topic in computer s
+8. matching is an important topic in computer sc
+9. atching is an important topic in computer sci
+10. tching is an important topic in computer scie
+
+DSA Concepts Used
+-----------------
+String matching, KMP, Rabin-Karp, rolling hash, sliding window, sets, maps, file handling.
+</pre>
+  </main>
+</body>
+</html>
